@@ -18,10 +18,10 @@
 (Set these commands or just delete the files if you don't need them)  
 `./commands/Bot/`  
 
-> Set the link in the `website` file. ***(delete if you don't have a website)***  
-> Set the link in the `invite` file. ***(delete if you don't need to share the bot's invite)***  
-> Set the link in the `project` file. ***(delete if you don't have a github page)***  
-> Set the guild and channel IDs in the `bugreport` file. ***(delete if you don't need to receive bug reports)***  
+> Set the link in the `website` file. ***(delete the file if you don't have a website)***  
+> Set the link in the `invite` file. ***(delete the file if you don't need to share the bot's invite)***  
+> Set the link in the `project` file. ***(delete the file if you don't have a github page)***  
+> Set the guild and channel IDs in the `bugreport` file. ***(delete the file if you don't need to receive bug reports)***  
 
 `./commands/Owner/`  
 > Set your ID in the `botactivity` file.  
