@@ -4,9 +4,9 @@
 
 **Dependencies:**  
 `npm install`
-> It should automatically install all the required dependencies
-> If not you need to manually install all the dependencies listed in the package.json file
-> Doing `npm install <dependency-name>`
+> It should automatically install all the required dependencies.
+> If not you need to manually install all the dependencies listed in the package.json file.
+> Doing `npm install <dependency-name>`.
 
 **Api keys:**  
 `config.json`
