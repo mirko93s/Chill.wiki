@@ -1,5 +1,5 @@
 **Requirements**  
-`node.js 10.17.0 LTS`
+`node.js 10.22.1 LTS`
 > [Get node.js here](https://nodejs.org/dist/latest-v10.x/)
 
 **Dependencies:**  
@@ -10,7 +10,7 @@
 `config.json`
 > Set all your token/api keys to run the bot properly.
 
-**Post-Install**  
+**Post-Install**  (outdated)
 (Set these commands or just delete the files if you don't need them)  
 `./commands/Bot/`  
 > Set the link in the `website` file. ***(delete if you don't have a website)***  
