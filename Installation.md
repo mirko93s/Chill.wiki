@@ -10,7 +10,7 @@
 
 **Api keys:**  
 `config.json`
-> Set all your token/api keys to run the bot properly.
+> Get and set all your token/api keys to run the bot properly.
 
 **Post-Install**
 > Post-Install section is outdated, there are many new things you should set if you are planning to self-host the bot.
