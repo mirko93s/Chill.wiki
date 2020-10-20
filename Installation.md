@@ -14,8 +14,10 @@
 
 **Post-Install**
 > Post-Install section is outdated, there are many new things you should set if you are planning to self-host the bot.
+
 (Set these commands or just delete the files if you don't need them)  
 `./commands/Bot/`  
+
 > Set the link in the `website` file. ***(delete if you don't have a website)***  
 > Set the link in the `invite` file. ***(delete if you don't need to share the bot's invite)***  
 > Set the link in the `project` file. ***(delete if you don't have a github page)***  
