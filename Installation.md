@@ -1,6 +1,6 @@
 **Requirements**  
-`node.js 10.22.1 LTS`
-> [Get node.js here](https://nodejs.org/dist/latest-v10.x/)
+`node.js 14.15.1 LTS`
+> [Get node.js here](https://nodejs.org/dist/latest-v14.x/)
 
 **Dependencies:**  
 `npm install`
@@ -25,3 +25,7 @@
 
 `./commands/Owner/`  
 > Set your ID in the `botactivity` file.  
+
+`./chill.js`  
+> Set channels IDs at line 69-70 and 74-75. ***(Delete those lines if you don't need counters in your server)***
+*client.channels.cache.get(\`paste-id-here\`)*
