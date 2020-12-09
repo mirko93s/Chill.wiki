@@ -1,2 +1,1 @@
-Welcome to the Chill wiki!
-More coming soon...
+# Chill WIKI
