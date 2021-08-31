@@ -1,7 +1,7 @@
 **Requirements**  
-`node.js@^14.x.x LTS`
-`discord.js@^12.x.x`
-> [Get node.js here](https://nodejs.org/dist/latest-v14.x/)
+`node.js@^16.6.x`
+`discord.js@^13.1.x`
+> [Get node.js here](https://nodejs.org/dist/latest-v16.x/)
 
 **Dependencies:**  
 `npm install`
@@ -12,7 +12,3 @@
 **Config.json:**  
 `config.json`
 > Get and set all your token/api keys and ids to run the bot properly.
-
-**Bot Setup**
-> The owner of the guiild will get a DM with all the instructions to setup the bot.  
-> TL;DR set each key on .setconfig as you prefer, then do .setup to create everything
