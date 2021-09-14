@@ -11,4 +11,4 @@
 
 **Config.json:**  
 `config.json`
-> Get and set all your token/api keys and ids to run the bot properly.
+> Get and set all your tokens/api keys, ids and links run the bot properly.
